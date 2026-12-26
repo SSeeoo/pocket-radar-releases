@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.4.0",
-  "apkUrl": "https://github.com/SSeeoo/pocket-radar-releases/releases/download/v1.4.0/pocket-radar.apk",
-  "notes": "앱 내 원탭 업데이트 + 무설치 원격 추천 키워드 동기화 + 드래곤볼·창원/마산 30개 추천 프리셋 + 쿨엔조이 초경량 감시"
+  "versionCode": 12,
+  "versionName": "1.4.1",
+  "apkUrl": "https://github.com/SSeeoo/pocket-radar-releases/releases/download/v1.4.1/pocket-radar.apk",
+  "notes": "추천 동기화 버튼 2회 탭 확인으로 수정 (WebView 팝업 차단 해결)"
 }
