@@ -1,0 +1,183 @@
+{
+  "version": "2026.12.27-v1",
+  "excludes": [
+    "노트북",
+    "구함",
+    "구합니다",
+    "매입",
+    "렌탈",
+    "대여",
+    "신발",
+    "슈즈",
+    "타이어",
+    "오토바이",
+    "모음",
+    "부터",
+    "리전",
+    "스텔스",
+    "벡터",
+    "그램",
+    "sodimm"
+  ],
+  "platforms": [
+    "bunjang",
+    "joongna",
+    "daangn",
+    "coolenjoy"
+  ],
+  "presets": [
+    {
+      "keyword": "250k",
+      "minMan": 20,
+      "maxMan": 310
+    },
+    {
+      "keyword": "265k",
+      "minMan": 25,
+      "maxMan": 310
+    },
+    {
+      "keyword": "270k",
+      "minMan": 30,
+      "maxMan": 310
+    },
+    {
+      "keyword": "285k",
+      "minMan": 45,
+      "maxMan": 310
+    },
+    {
+      "keyword": "7900x",
+      "minMan": 25,
+      "maxMan": 310
+    },
+    {
+      "keyword": "7900x3d",
+      "minMan": 30,
+      "maxMan": 310
+    },
+    {
+      "keyword": "7950x",
+      "minMan": 35,
+      "maxMan": 310
+    },
+    {
+      "keyword": "7950x3d",
+      "minMan": 40,
+      "maxMan": 310
+    },
+    {
+      "keyword": "9800x3d",
+      "minMan": 45,
+      "maxMan": 310
+    },
+    {
+      "keyword": "9900x",
+      "minMan": 35,
+      "maxMan": 310
+    },
+    {
+      "keyword": "9900x3d",
+      "minMan": 45,
+      "maxMan": 310
+    },
+    {
+      "keyword": "9950x",
+      "minMan": 50,
+      "maxMan": 310
+    },
+    {
+      "keyword": "9950x3d",
+      "minMan": 55,
+      "maxMan": 310
+    },
+    {
+      "keyword": "반본체",
+      "minMan": 55,
+      "maxMan": 185
+    },
+    {
+      "keyword": "5060ti",
+      "minMan": 150,
+      "maxMan": 300
+    },
+    {
+      "keyword": "4070ti",
+      "minMan": 165,
+      "maxMan": 300
+    },
+    {
+      "keyword": "5070ti",
+      "minMan": 200,
+      "maxMan": 310
+    },
+    {
+      "keyword": "5060ti 16",
+      "minMan": 65,
+      "maxMan": 115
+    },
+    {
+      "keyword": "4070ti super",
+      "minMan": 85,
+      "maxMan": 125
+    },
+    {
+      "keyword": "ddr5 32",
+      "minMan": 20,
+      "maxMan": 48
+    },
+    {
+      "keyword": "ddr5 64",
+      "minMan": 40,
+      "maxMan": 85
+    },
+    {
+      "keyword": "sn850x",
+      "minMan": 12,
+      "maxMan": 30
+    },
+    {
+      "keyword": "p41",
+      "minMan": 12,
+      "maxMan": 30
+    },
+    {
+      "keyword": "b860",
+      "minMan": 10,
+      "maxMan": 25
+    },
+    {
+      "keyword": "b850",
+      "minMan": 12,
+      "maxMan": 28
+    },
+    {
+      "keyword": "z890",
+      "minMan": 15,
+      "maxMan": 35
+    },
+    {
+      "keyword": "슈퍼플라워 850",
+      "minMan": 8,
+      "maxMan": 16
+    },
+    {
+      "keyword": "본체",
+      "minMan": 50,
+      "maxMan": 310,
+      "region": "창원"
+    },
+    {
+      "keyword": "반본체",
+      "minMan": 40,
+      "maxMan": 200,
+      "region": "창원"
+    },
+    {
+      "keyword": "본체",
+      "minMan": 50,
+      "maxMan": 310,
+      "region": "마산"
+    }
+  ]
+}
