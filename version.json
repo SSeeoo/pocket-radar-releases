@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.4.2",
-  "apkUrl": "https://github.com/SSeeoo/pocket-radar-releases/releases/download/v1.4.2/pocket-radar.apk",
-  "notes": "공통 제외 키워드 관리 칸 추가 (전체 키워드 자동 적용 + 개별 카드 중복 제외어 정리)"
+  "versionCode": 14,
+  "versionName": "1.4.3",
+  "apkUrl": "https://github.com/SSeeoo/pocket-radar-releases/releases/download/v1.4.3/pocket-radar.apk",
+  "notes": "알림 감시 제목 키워드 경계 필터 추가 (UK8 265-270 신발·오토바이·타이어 오탐 원천 차단)"
 }
