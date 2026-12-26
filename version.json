@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.4.1",
-  "apkUrl": "https://github.com/SSeeoo/pocket-radar-releases/releases/download/v1.4.1/pocket-radar.apk",
-  "notes": "추천 동기화 버튼 2회 탭 확인으로 수정 (WebView 팝업 차단 해결)"
+  "versionCode": 13,
+  "versionName": "1.4.2",
+  "apkUrl": "https://github.com/SSeeoo/pocket-radar-releases/releases/download/v1.4.2/pocket-radar.apk",
+  "notes": "공통 제외 키워드 관리 칸 추가 (전체 키워드 자동 적용 + 개별 카드 중복 제외어 정리)"
 }
